@@ -11,17 +11,17 @@ export default function Overlay() {
   });
 
   // Opacity transforms for each section - perfectly sequential to avoid overlapping
-  const opacity1 = useTransform(scrollYProgress, [0, 0.1, 0.15], [1, 1, 0]);
-  const y1 = useTransform(scrollYProgress, [0, 0.15], [0, -100]);
+  const opacity1 = useTransform(scrollYProgress, [0, 0.10, 0.15, 0.87, 0.93], [1, 1, 0, 0, 1]);
+  const y1 = useTransform(scrollYProgress, [0, 0.15, 0.86, 0.87, 0.93], [0, -100, -100, 0, 0]);
 
-  const opacity2 = useTransform(scrollYProgress, [0.15, 0.2, 0.3, 0.35], [0, 1, 1, 0]);
-  const y2 = useTransform(scrollYProgress, [0.15, 0.2, 0.3, 0.35], [100, 0, 0, -100]);
+  const opacity2 = useTransform(scrollYProgress, [0.25, 0.32, 0.52, 0.58], [0, 1, 1, 0]);
+  const y2 = useTransform(scrollYProgress, [0.25, 0.32, 0.52, 0.58], [100, 0, 0, -100]);
 
-  const opacity3 = useTransform(scrollYProgress, [0.35, 0.4, 0.5, 0.55], [0, 1, 1, 0]);
-  const y3 = useTransform(scrollYProgress, [0.35, 0.4, 0.5, 0.55], [100, 0, 0, -100]);
+  const opacity3 = useTransform(scrollYProgress, [0.60, 0.67, 0.87, 0.93], [0, 1, 1, 0]);
+  const y3 = useTransform(scrollYProgress, [0.60, 0.67, 0.87, 0.93], [100, 0, 0, -100]);
 
   return (
-    <div ref={containerRef} className="absolute top-0 left-0 w-full h-[250vh] pointer-events-none z-10">
+    <div ref={containerRef} className="absolute top-0 left-0 w-full h-[350vh] pointer-events-none z-10">
       <div className="sticky top-0 h-screen w-full flex items-center">
         
         {/* Section 1 (0% scroll): Center */}

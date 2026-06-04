@@ -20,7 +20,7 @@ export default function ScrollyCanvas() {
     target: containerRef,
     offset: ["start start", "end end"]
   });
-  const frameIndex = useTransform(scrollYProgress, [0, 0.7, 1.2], [0, 96, 191]);
+  const frameIndex = useTransform(scrollYProgress, [0, 0.78, 0.96], [0, 95, 191]);
 
   useEffect(() => {
     const loadedImages: HTMLImageElement[] = [];
@@ -88,7 +88,7 @@ export default function ScrollyCanvas() {
   }, [images, frameIndex]);
 
   return (
-    <div ref={containerRef} className="relative w-full h-[250vh]">
+    <div ref={containerRef} className="relative w-full h-[350vh]">
       <div className="sticky top-0 h-screen w-full overflow-hidden bg-[#121212]">
         <canvas ref={canvasRef} className="w-full h-full block object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#121212]/10 to-[#121212]/80 pointer-events-none" />
