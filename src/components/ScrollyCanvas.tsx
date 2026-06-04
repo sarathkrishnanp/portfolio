@@ -5,9 +5,11 @@ import { useScroll, useTransform, useMotionValueEvent } from "framer-motion";
 
 const FRAME_COUNT = 192;
 
+const BLOB_BASE_URL = "https://hdkutciix1mxf4nv.public.blob.vercel-storage.com/";
+
 const currentFrame = (index: number) => {
   const paddedIndex = index.toString().padStart(3, "0");
-  return `/sequence/frame_${paddedIndex}_delay-0.041s.png`;
+  return `${BLOB_BASE_URL}frame_${paddedIndex}_delay-0.041s.png`;
 };
 
 export default function ScrollyCanvas() {
